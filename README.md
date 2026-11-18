@@ -1,6 +1,6 @@
 # Tomiwa Ogunmodede
 
-Product & Technology Leader | Senior Product Designer · Dubai, UAE. I design the interfaces, work through the underlying product decisions, and increasingly ship the code.
+Product & Technology Leader | Senior Product Designer. I design interfaces, work through underlying product decisions, and ship code.
 
 [Portfolio and case studies](https://tomiwao.com/work) | [Résumé and role views](https://tomiwao.com/resume)
 
