@@ -23,7 +23,7 @@ I design complex products and build the software behind them. My work spans offl
 
 At Learning Equality I worked on Kolibri, an offline-first learning platform reaching 13M+ learners and educators across 220+ countries and territories. I extended and maintained its existing 500+ component design system and gave design direction across six Google Summer of Code projects (2023–2026).
 
-My Learning Equality identity is [@tomiwaoLE](https://github.com/tomiwaoLE), credited in [Kolibri's AUTHORS.md](https://github.com/learningequality/kolibri/blob/develop/AUTHORS.md). Start with these original records:
+My Learning Equality identity is [@tomiwaoLE](https://github.com/tomiwaoLE), credited in [Kolibri's AUTHORS.md](https://github.com/learningequality/kolibri/blob/develop/AUTHORS.md). Earlier independent work is under [@tomiwao](https://github.com/tomiwao). Start with these original records:
 
 - [Copy a class: requirements and design alternatives](https://github.com/learningequality/kolibri/issues/11245#issuecomment-1720178979)
 - [Detailed quiz results: percentage versus exact count](https://github.com/learningequality/kolibri/issues/11246#issuecomment-1720185570)
