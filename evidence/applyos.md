@@ -9,9 +9,9 @@ flowchart TD
  A[Role and confirmed candidate facts] --> B[Extract structured signals]
  B --> C{Deterministic eligibility}
  C -->|Hard exclusion| D[Block]
- C -->|Uncertain| E[Request clarification]
+ C -->|Uncertain| E[Preserve fit and request clarification]
+ E -->|Resolved facts| C
  C -->|Eligible| F[Versioned fit score]
- E --> F
  F --> G[Evidence-backed preparation]
  G --> H[Candidate reviews]
  H --> I[Candidate submits at employer site]
