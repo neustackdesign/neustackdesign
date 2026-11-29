@@ -21,7 +21,7 @@ I design complex products and build the software behind them. My work spans offl
 
 ## Open-source product design
 
-At Learning Equality I worked on Kolibri, an offline-first learning platform reaching 13M+ learners and educators across 220+ countries and territories. I extended and maintained its existing 500+ component design system, and contributed design direction and review across six Google Summer of Code projects (2023–2026).
+At Learning Equality I worked on Kolibri, an offline-first learning platform reaching 13M+ learners and educators across 220+ countries and territories. I extended and maintained its existing 500+ component design system, and gave design direction to six Google Summer of Code projects (2023–2026). The GSoC work happened mostly outside GitHub and is self-reported; it was not formal PR review or official mentoring ([what is publicly verifiable](https://github.com/neustackdesign/open-source-contributions#google-summer-of-code)).
 
 My Learning Equality identity is [@tomiwaoLE](https://github.com/tomiwaoLE), credited in [Kolibri's AUTHORS.md](https://github.com/learningequality/kolibri/blob/develop/AUTHORS.md). Start with these original records:
 
