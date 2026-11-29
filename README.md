@@ -1,34 +1,48 @@
 # Tomiwa Ogunmodede
 
-Product & Technology Leader | Senior Product Designer. I design interfaces, work through underlying product decisions, and ship code.
+**Product & Technology Leader | Senior Product Designer**  
+Lagos, Nigeria
 
-[Portfolio and case studies](https://tomiwao.com/work) | [Résumé and role views](https://tomiwao.com/resume)
+I design complex products and build the software behind them. My work spans offline education, payments, hospitality operations and AI-assisted design.
 
-## Work with measured outcomes
+[Portfolio](https://tomiwao.com/work) · [Résumé](https://tomiwao.com/resume) · [LinkedIn](https://www.linkedin.com/in/tomiwaao) · [X](https://x.com/thetaeo)
 
-- [Farmcrowdy: farm sponsorship and product leadership](https://tomiwao.com/work/farmcrowdy-product-leadership). First design hire, then Head of Products and Program Management. Redesigning first-time mobile sponsorship took conversion from **18% to 60%**. Built its first **300+ component** design system.
-- [Kolibri: content import without dependable internet](https://tomiwao.com/work/kolibri-content-import). **85% better import discoverability** and **60% fewer failed imports**, both **in usability testing**. Extended the existing open-source Kolibri Design System; [credited contributor](https://github.com/learningequality/kolibri/blob/develop/AUTHORS.md).
-- [Lion Hospitality: an operating system for our restaurants](https://tomiwao.com/work/lion-hospitality). Led product and technology for Lion Hospitality Partners. Between 1 April and 17 October 2026, the platform collected ₦1.95bn (about US$1.4M) across 39,680 paid tickets across 14 venues. Replaced paper dockets with item-level KDS routing and a ready-before-served kitchen gate, cutting runners needed per venue from roughly ten to two or three.
-- [Mular](https://tomiwao.com/work/mular). Co-founder leading product design, growth and partnerships; **$2.1M+ processed across 19,000+ transactions**, 5,400+ users and 80+ business accounts. Led the Zuba settlement partnership, cutting upfront stablecoin-to-fiat conversion costs to near zero.
-- [Earlybean](https://tomiwao.com/work/earlybean). Co-founder and Product Lead, designing family finance and school payments across parents, children, schools and merchants; **10,000+ users (3,416 active)**, **₦48.29m cumulative inflows**, and 10 schools and merchants onboarded.
-- [Neustack Studio](https://neustackstudio.com/) and [Axis & Sage Advisory](https://axisandsage.com/). Founder of Neustack Studio and Co-founder, Product & Technology at Axis & Sage Advisory, leading brand and product delivery and advising fintech, hospitality and enterprise teams across the GCC and Africa on product architecture, conversion design and AI-assisted delivery.
+## Selected systems
 
-## Early AI experience
+| Project | What to inspect |
+| --- | --- |
+| [Figma Bridge](https://github.com/neustackdesign/figma-bridge) | Browser HTML/SVG and PDF to editable Figma layers; Figma-to-HTML export. Public implementation, tests and [CI](https://github.com/neustackdesign/figma-bridge/actions). |
+| [African Icon Library](https://github.com/neustackdesign/african-icon-library) | 30 released SVG icons, 54 African country maps, a shared asset contract and generated distributions. [Live library](https://icons.neustackstudio.com/) · [CI](https://github.com/neustackdesign/african-icon-library/actions). |
+| [Learning Equality / Kolibri](evidence/learning-equality.md) | Publicly attributable product design, component governance and cross-functional discussions, 2022–2026. |
+| [Branch](evidence/branch.md) | A generative design studio that exposes assumptions before rendering. [Live product](https://branch.neustackstudio.com/). Architecture overview; private source. |
+| [ApplyOS](evidence/applyos.md) | Deterministic eligibility, versioned scoring and evidence-backed AI. Calibration precision improved from 59% to 89% on 171 hand-labelled roles. Architecture overview; private source. |
+| [Fleetpass](https://tomiwao.com/work/fleetpass) | Vehicle and driver document verification, confidence thresholds and renewal workflows. Case study; private source. |
+| [Axis & Sage Advisory](https://github.com/neustackdesign/axis-and-sage-site) | Public website implementation. [Live site](https://axisandsage.com/). |
 
-- [RIIID Labs](https://tomiwao.com/work/riiid-jarvis) (2021–2022, pre-ChatGPT AI education products). Designed Jarvis, turning AI learner predictions into teacher actions after research with US K–12 educators, and Shaipe, an AI-assisted LSAT study companion.
-- [AdPipe / SuperGIF](https://tomiwao.com/work/adpipe-supergif) (2022–2023). Designed AI-assisted enterprise video workflows across generation, asset versions, brand controls, human review, approval and export, during the period leading into its announced $3M seed.
+## Open-source product design
 
-## Products
+At Learning Equality I worked on Kolibri, an offline-first learning platform reaching 13M+ learners and educators across 220+ countries and territories. I extended and maintained its existing 500+ component design system, and contributed design direction and review across six Google Summer of Code projects (2023–2026).
 
-- [ApplyOS](https://tomiwao.com/work/applyos) | Candidate-controlled job discovery, evidence-backed answers and transparent eligibility. Feed precision went from **59% to 89%** on 171 hand-labelled roles.
-- [Fleetpass](https://tomiwao.com/work/fleetpass) | Vehicle and driver document tracking, verified extraction and renewal preparation.
-- [Branch](https://branch.neustackstudio.com/) | A generative product-design studio I designed and built in React and TypeScript (first working version in under five hours). Given a rough brief or existing screens, it states what it knows for sure, what it is inferring and what it is guessing before drawing anything, flags edge cases, and lets you correct a single screen or the whole flow.
-- [Figma Bridge](https://github.com/neustackdesign/figma-bridge) | Built a local-first design-engineering tool that imports rendered browser HTML and SVG as editable Figma layers, reconstructs PDF vectors with raster fallback, and exports Figma frames back to clean HTML.
+My Learning Equality identity is [@tomiwaoLE](https://github.com/tomiwaoLE), credited in [Kolibri's AUTHORS.md](https://github.com/learningequality/kolibri/blob/develop/AUTHORS.md). Start with these original records:
 
-## Open source
+- [Copy a class: requirements and design alternatives](https://github.com/learningequality/kolibri/issues/11245#issuecomment-1720178979)
+- [Detailed quiz results: percentage versus exact count](https://github.com/learningequality/kolibri/issues/11246#issuecomment-1720185570)
+- [Resource sidebar: navigation and current resource visibility](https://github.com/learningequality/kolibri/issues/10092)
+- [Product logo guidelines: component governance](https://github.com/learningequality/kolibri-design-system/issues/614#issuecomment-2051986809)
 
-- Kolibri (Learning Equality), 2022–2026: Senior Product Designer; contributor to the open-source Kolibri Design System, listed in [AUTHORS.md](https://github.com/learningequality/kolibri/blob/develop/AUTHORS.md) as @tomiwaoLE.
-- [African Icon Library V2](https://icons.neustackstudio.com/) | **30 released SVG icons**, **54 African country maps** and a consistent 24px system. [Repository](https://github.com/neustackdesign/african-icon-library). [Figma file](https://www.figma.com/community/file/1688005719745631513/african-icon-library-v2) | [Figma plugin](https://www.figma.com/community/plugin/1687997071772751842/african-icon-library).
-- [Webflow Element Copier](https://github.com/tomiwao/webflow-element-copier) | Browser-to-design tooling experiment.
+[Full contribution index](evidence/learning-equality.md) · [Content import case study](https://tomiwao.com/work/kolibri-content-import): 85% better discoverability and 60% fewer failed imports in usability testing.
 
-[Selected case studies](https://tomiwao.com/work) include research, design decisions, interactive flows, implementation and source-specific evidence.
+## Operating scale
+
+- [Lion Hospitality Partners](https://tomiwao.com/work/lion-hospitality): Led product and technology as CTO. The platform collected ₦1.95bn (about US$1.4M) across 39,680 paid tickets at 14 venues between 1 April and 17 October 2026. Item-level kitchen routing cut runners needed per venue from roughly ten to two or three.
+- [Mular](https://tomiwao.com/work/mular): Co-founded a stablecoin-to-naira payments product that processed $2.1M+ across 19,000+ transactions, serving 5,400+ users and 80+ business accounts. Led the Zuba settlement partnership, bringing upfront conversion costs close to zero.
+- [Earlybean](https://tomiwao.com/work/earlybean): Co-founded a family finance and school payments product with 10,000+ users (3,416 active), ₦48.29m cumulative inflows and 10 schools and merchants onboarded.
+- [Farmcrowdy](https://tomiwao.com/work/farmcrowdy-product-leadership): First design hire, later Head of Products and Program Management. Redesigned the first-time mobile sponsorship journey, moving conversion from 18% to 60%. Built its first 300+ component design system.
+
+## AI product experience
+
+Before the generative AI boom, I designed [Jarvis and Shaipe at RIIID Labs](https://tomiwao.com/work/riiid-jarvis) (2021–2022), and [enterprise AI-assisted video workflows at AdPipe / SuperGIF](https://tomiwao.com/work/adpipe-supergif) (2022–2023), including brand controls, human review and approval. Branch and ApplyOS extend that work into tools I designed and built.
+
+## Other work
+
+[Neustack Studio](https://neustackstudio.com/) · [Axis & Sage Advisory](https://axisandsage.com/) · [Webflow Element Copier](https://github.com/tomiwao/webflow-element-copier) (earlier browser-to-design experiment).
