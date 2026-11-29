@@ -13,9 +13,9 @@ I design complex products and build the software behind them. My work spans offl
 | --- | --- |
 | [Figma Bridge](https://github.com/neustackdesign/figma-bridge) | Browser HTML/SVG and PDF to editable Figma layers; Figma-to-HTML export. Public implementation, tests and [CI](https://github.com/neustackdesign/figma-bridge/actions). |
 | [African Icon Library](https://github.com/neustackdesign/african-icon-library) | 30 released SVG icons, 54 African country maps, a shared asset contract and generated distributions. [Live library](https://icons.neustackstudio.com/) · [CI](https://github.com/neustackdesign/african-icon-library/actions). |
-| [Learning Equality / Kolibri](evidence/learning-equality.md) | Publicly attributable product design, component governance and cross-functional discussions, 2022–2026. |
-| [Branch](evidence/branch.md) | A generative design studio that exposes assumptions before rendering. [Live product](https://branch.neustackstudio.com/). Architecture overview; private source. |
-| [ApplyOS](evidence/applyos.md) | Deterministic eligibility, versioned scoring and evidence-backed AI. Calibration precision improved from 59% to 89% on 171 hand-labelled roles. Architecture overview; private source. |
+| [Learning Equality / Kolibri](https://github.com/neustackdesign/open-source-contributions) | Publicly attributable product design, component governance and cross-functional discussions, 2022–2026. |
+| [Branch](https://github.com/neustackdesign/branch-architecture) | A generative design studio that exposes assumptions before rendering. [Live product](https://branch.neustackstudio.com/). Architecture overview; private source. |
+| [ApplyOS](https://github.com/neustackdesign/applyos-evals) | Deterministic eligibility, versioned scoring and evidence-backed AI. Calibration precision improved from 59% to 89% on 171 hand-labelled roles. Architecture overview; private source. |
 | [Fleetpass](https://tomiwao.com/work/fleetpass) | Vehicle and driver document verification, confidence thresholds and renewal workflows. Case study; private source. |
 | [Axis & Sage Advisory](https://github.com/neustackdesign/axis-and-sage-site) | Public website implementation. [Live site](https://axisandsage.com/). |
 
@@ -30,7 +30,7 @@ My Learning Equality identity is [@tomiwaoLE](https://github.com/tomiwaoLE), cre
 - [Resource sidebar: navigation and current resource visibility](https://github.com/learningequality/kolibri/issues/10092)
 - [Product logo guidelines: component governance](https://github.com/learningequality/kolibri-design-system/issues/614#issuecomment-2051986809)
 
-[Full contribution index](evidence/learning-equality.md) · [Content import case study](https://tomiwao.com/work/kolibri-content-import): 85% better discoverability and 60% fewer failed imports in usability testing.
+[Full contribution index](https://github.com/neustackdesign/open-source-contributions) · [Content import case study](https://tomiwao.com/work/kolibri-content-import): 85% better discoverability and 60% fewer failed imports in usability testing.
 
 ## Operating scale
 
