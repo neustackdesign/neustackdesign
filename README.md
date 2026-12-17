@@ -34,7 +34,7 @@ My Learning Equality identity is [@tomiwaoLE](https://github.com/tomiwaoLE), cre
 
 ## Operating scale
 
-- [Lion Hospitality Partners](https://tomiwao.com/work/lion-hospitality): Led product and technology as CTO. The platform collected ₦1.95bn (about US$1.4M) across 39,680 paid tickets at 14 venues between 1 April and 17 October 2026. Item-level kitchen routing cut runners needed per venue from roughly ten to two or three.
+- [Lion Hospitality Partners](https://tomiwao.com/work/lion-hospitality): Led product and technology as CTO. The platform handled 56,810 paid tickets at 14 venues between 1 April and 1 December 2026. Item-level kitchen routing cut runners needed per venue from roughly ten to two or three.
 - [Mular](https://tomiwao.com/work/mular): Co-founded a stablecoin-to-naira payments product that processed $2.1M+ across 19,000+ transactions, serving 5,400+ users and 80+ business accounts. Led the Zuba settlement partnership, bringing upfront conversion costs close to zero.
 - [Earlybean](https://tomiwao.com/work/earlybean): Co-founded a family finance and school payments product with 10,000+ users (3,416 active), ₦48.29m cumulative inflows and 10 schools and merchants onboarded.
 - [Farmcrowdy](https://tomiwao.com/work/farmcrowdy-product-leadership): First design hire, later Head of Products and Program Management. Redesigned the first-time mobile sponsorship journey, moving conversion from 18% to 60%. Built its first 300+ component design system.
