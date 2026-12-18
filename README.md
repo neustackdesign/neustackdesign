@@ -3,7 +3,7 @@
 **Product & Technology Leader | Senior Product Designer**  
 Lagos, Nigeria
 
-I design complex products and build the software behind them. My work spans offline education, payments, hospitality operations and AI-assisted design.
+I started at Farmcrowdy as its first designer. Three months later I was leading design and marketing. I went on to lead product, co-founded two fintechs and now run a five-person product and technology team at Lion Hospitality Partners.\n\nI still write code. I built [Branch](https://tomiwao.com/work/branch) because I wanted to see what an AI design tool had assumed before it drew a screen. [Figma Bridge](https://github.com/neustackdesign/figma-bridge) lets me take a working interface back into Figma as editable layers.
 
 [Portfolio](https://tomiwao.com/work) · [Résumé](https://tomiwao.com/resume) · [LinkedIn](https://www.linkedin.com/in/tomiwaao) · [X](https://x.com/thetaeo)
 
@@ -34,10 +34,10 @@ My Learning Equality identity is [@tomiwaoLE](https://github.com/tomiwaoLE), cre
 
 ## Operating scale
 
-- [Lion Hospitality Partners](https://tomiwao.com/work/lion-hospitality): Led product and technology as CTO. The platform handled 56,810 paid tickets at 14 venues between 1 April and 1 December 2026. Item-level kitchen routing cut runners needed per venue from roughly ten to two or three.
+- [Lion Hospitality Partners](https://tomiwao.com/work/lion-hospitality): As CTO, I redesigned how a single order reaches several kitchens. The platform handled 56,810 paid tickets at 14 venues between 1 April and 1 December 2026. Item-level kitchen routing cut runners needed per venue from roughly ten to two or three.
 - [Mular](https://tomiwao.com/work/mular): Co-founded a stablecoin-to-naira payments product that processed $2.1M+ across 19,000+ transactions, serving 5,400+ users and 80+ business accounts. Led the Zuba settlement partnership, bringing upfront conversion costs close to zero.
-- [Earlybean](https://tomiwao.com/work/earlybean): Co-founded a family finance and school payments product with 10,000+ users (3,416 active), ₦48.29m cumulative inflows and 10 schools and merchants onboarded.
-- [Farmcrowdy](https://tomiwao.com/work/farmcrowdy-product-leadership): First design hire, later Head of Products and Program Management. Redesigned the first-time mobile sponsorship journey, moving conversion from 18% to 60%. Built its first 300+ component design system.
+- [Earlybean](https://tomiwao.com/work/earlybean): Co-founded Earlybean and led the rebuild of two disconnected apps after surveying families. Parents set spending permissions and children pay by card or wristband. The product reached 10,000+ users (3,416 active in July 2026), ₦48.29m cumulative inflows and 10 schools and merchants onboarded.
+- [Farmcrowdy](https://tomiwao.com/work/farmcrowdy-product-leadership): First design hire, later Head of Products and Program Management. Interviewed farmers and sponsors, then redesigned mobile checkout to show costs and potential returns per farm unit. First-time conversion rose from 18% to 60%. Built its first 300+ component design system.
 
 ## AI product experience
 
