@@ -3,32 +3,34 @@
 **Product & Technology Leader | Senior Product Designer**  
 Lagos, Nigeria
 
-I started at Farmcrowdy as its first designer. Three months later I was leading design and marketing. I went on to lead product, co-founded two fintechs and now run a five-person product and technology team at Lion Hospitality Partners.\n\nI still write code. I built [Branch](https://tomiwao.com/work/branch) because I wanted to see what an AI design tool had assumed before it drew a screen. [Figma Bridge](https://github.com/neustackdesign/figma-bridge) lets me take a working interface back into Figma as editable layers.
+I started at Farmcrowdy as its first designer. Three months later I was leading design and marketing. I went on to lead product, co-founded two fintechs and now run a five-person product and technology team at Lion Hospitality Partners.
+
+I design products and build them with Claude Code. I made [Branch](https://tomiwao.com/work/branch) because I wanted to see what an AI design tool had assumed before it drew a screen. [Figma Bridge](https://github.com/neustackdesign/figma-bridge) lets me take a working interface back into Figma as editable layers.
 
 [Portfolio](https://tomiwao.com/work) · [Résumé](https://tomiwao.com/resume) · [LinkedIn](https://www.linkedin.com/in/tomiwaao) · [X](https://x.com/thetaeo)
 
 ## Selected systems
 
-| Project | What to inspect |
+| Project | What it does |
 | --- | --- |
-| [Figma Bridge](https://github.com/neustackdesign/figma-bridge) | Browser HTML/SVG and PDF to editable Figma layers; Figma-to-HTML export. Public implementation, tests and [CI](https://github.com/neustackdesign/figma-bridge/actions). |
-| [African Icon Library](https://github.com/neustackdesign/african-icon-library) | 30 released SVG icons, 54 African country maps, a shared asset contract and generated distributions. [Live library](https://icons.neustackstudio.com/) · [CI](https://github.com/neustackdesign/african-icon-library/actions). |
-| [Learning Equality / Kolibri](https://github.com/neustackdesign/open-source-contributions) | Publicly attributable product design, component governance and cross-functional discussions, 2022–2026. |
-| [Branch](https://github.com/neustackdesign/branch-architecture) | A generative design studio that exposes assumptions before rendering. [Live product](https://branch.neustackstudio.com/). Architecture overview; private source. |
-| [ApplyOS](https://github.com/neustackdesign/applyos-evals) | Deterministic eligibility, versioned scoring and evidence-backed AI. Calibration precision improved from 59% to 89% on 171 hand-labelled roles. Architecture overview; private source. |
-| [Fleetpass](https://tomiwao.com/work/fleetpass) | Vehicle and driver document verification, confidence thresholds and renewal workflows. Case study; private source. |
-| [Axis & Sage Advisory](https://github.com/neustackdesign/axis-and-sage-site) | Public website implementation. [Live site](https://axisandsage.com/). |
+| [Figma Bridge](https://github.com/neustackdesign/figma-bridge) | Turns web pages, SVGs and PDFs into editable Figma layers, and Figma frames back into HTML. Open source, with tests and [CI](https://github.com/neustackdesign/figma-bridge/actions). |
+| [African Icon Library](https://github.com/neustackdesign/african-icon-library) | 30 African icons and 54 country maps, as SVGs, code packages and a Figma plugin. [Live library](https://icons.neustackstudio.com/) · [CI](https://github.com/neustackdesign/african-icon-library/actions). |
+| [Learning Equality / Kolibri](https://github.com/neustackdesign/open-source-contributions) | My design work on an open-source learning platform, 2022–2026, in the original GitHub discussions. |
+| [Branch](https://github.com/neustackdesign/branch-architecture) | Turns a rough brief into a full flow, and shows what it's guessing before it draws. [Try it](https://branch.neustackstudio.com/). |
+| [ApplyOS](https://github.com/neustackdesign/applyos-evals) | Job-search software that rules out roles you can't apply for, then scores the rest. Precision rose from 59% to 89% on 171 roles I labelled by hand. |
+| [Fleetpass](https://tomiwao.com/work/fleetpass) | Reads vehicle and driver documents, flags what's missing or expiring and tracks each renewal. |
+| [Axis & Sage Advisory](https://github.com/neustackdesign/axis-and-sage-site) | The website for the advisory I co-founded. [Live site](https://axisandsage.com/). |
 
 ## Open-source product design
 
 At Learning Equality I worked on Kolibri, an offline-first learning platform reaching 13M+ learners and educators across 220+ countries and territories. I extended and maintained its existing 500+ component design system and gave design direction across six Google Summer of Code projects (2023–2026).
 
-My Learning Equality identity is [@tomiwaoLE](https://github.com/tomiwaoLE), credited in [Kolibri's AUTHORS.md](https://github.com/learningequality/kolibri/blob/develop/AUTHORS.md). Earlier independent work is under [@tomiwao](https://github.com/tomiwao). Start with these original records:
+I worked there as [@tomiwaoLE](https://github.com/tomiwaoLE). A few discussions that show how I work:
 
-- [Copy a class: requirements and design alternatives](https://github.com/learningequality/kolibri/issues/11245#issuecomment-1720178979)
+- [Copy a class: requirements and options](https://github.com/learningequality/kolibri/issues/11245#issuecomment-1720178979)
 - [Detailed quiz results: percentage versus exact count](https://github.com/learningequality/kolibri/issues/11246#issuecomment-1720185570)
 - [Resource sidebar: navigation and current resource visibility](https://github.com/learningequality/kolibri/issues/10092)
-- [Product logo guidelines: component governance](https://github.com/learningequality/kolibri-design-system/issues/614#issuecomment-2051986809)
+- [Product logo guidelines: size and spacing rules](https://github.com/learningequality/kolibri-design-system/issues/614#issuecomment-2051986809)
 
 [Full contribution index](https://github.com/neustackdesign/open-source-contributions) · [Content import case study](https://tomiwao.com/work/kolibri-content-import): 85% better discoverability and 60% fewer failed imports in usability testing.
 
