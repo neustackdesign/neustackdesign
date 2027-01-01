@@ -45,6 +45,16 @@ I worked there as [@tomiwaoLE](https://github.com/tomiwaoLE). A few discussions 
 
 Before the generative AI boom, I designed [Jarvis and Shaipe at RIIID Labs](https://tomiwao.com/work/riiid-jarvis) (2021–2022), and [enterprise AI-assisted video workflows at AdPipe / SuperGIF](https://tomiwao.com/work/adpipe-supergif) (2022–2023), including brand controls, human review and approval. Branch and ApplyOS extend that work into tools I designed and built.
 
+## Recognition and community
+
+- Judge and mentor, Future Caribbean Global Agentic AI Buildathon (2026): 236 applications from 39 countries.
+- Active member of [EdTech Remix](https://dschool.stanford.edu/stories/edtech-remix), the edtech design community at Stanford's d.school (2025 to present).
+- Earlybean: Techstars Anjal Z Founder Catalyst (2023), NSIA Prize for Innovation (2024), AOT Lagos Technology Innovation of the Year (2024) and Web Summit Qatar PITCH top three (2025).
+- Designed the UNHCR Kolibri FLY evaluation rubric for refugee and host communities in Kenya, Jordan, Uganda and Tanzania.
+- Lead speaker, AICTTRA 2025.
+
+[Full list and recommendations](https://tomiwao.com/about#recognition)
+
 ## Other work
 
 [Neustack Studio](https://neustackstudio.com/) · [Axis & Sage Advisory](https://axisandsage.com/) · [Webflow Element Copier](https://github.com/tomiwao/webflow-element-copier) (earlier browser-to-design experiment).
